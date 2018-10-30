@@ -26,3 +26,11 @@ plt.show()
 
 # Clear the figure
 plt.clf()
+
+# Transpose np_aw: np_aw_t
+np_aw_t = np.transpose(np_aw)
+print(np_aw_t)
+
+# Plot np_aw_t and show
+plt.plot(np_aw_t)
+plt.show()
